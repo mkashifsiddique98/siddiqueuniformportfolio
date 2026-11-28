@@ -1,0 +1,66 @@
+export type School = {
+  name: string
+  area: string
+  featured?: boolean
+  isPartner?: boolean
+}
+
+// Mark isPartner only after the business confirms the relationship.
+export const schools: School[] = [
+  { name: 'Jinnah Schools – Fatima Campus', area: 'Tanda', featured: true },
+  { name: 'Jinnah Schools – Ahmed Campus', area: 'Tanda', featured: true },
+  { name: 'Dar-e-Arqam Model High School', area: 'Tanda', featured: true },
+  { name: 'The Spirit School – Kashmir Campus', area: 'Tanda', featured: true },
+  { name: 'Al-Noor Grammar Boys High School', area: 'Tanda' },
+  { name: 'Hira School', area: 'Tanda' },
+  { name: 'Government Higher Secondary School Tanda', area: 'Tanda' },
+  { name: 'Government Girls High School Tanda', area: 'Tanda' },
+  { name: 'Jinnah Girls High School Tanda', area: 'Tanda' },
+  { name: 'Iqra School System – Fatima Jinnah Campus', area: 'Tanda' },
+  { name: 'Gujrat Public School for Boys', area: 'Karianwala' },
+  { name: 'Jinnah Model High School', area: 'Karianwala' },
+  { name: 'Allied School Karianwala Campus', area: 'Karianwala', featured: true },
+  { name: 'Government Boys High School Karianwala', area: 'Karianwala' },
+  { name: 'Government Boys Primary School Karianwala', area: 'Karianwala' },
+  { name: 'Government Girls High School Karianwala', area: 'Karianwala' },
+  { name: 'Al-Suffah Model School', area: 'Karianwala' },
+  { name: 'Inzimam-ul-Haq High School', area: 'Karianwala' },
+  { name: 'The Knowledge School', area: 'Bhagowal Kalan', featured: true },
+  { name: 'Allied School Bhagowal Kalan', area: 'Bhagowal Kalan', featured: true },
+  { name: 'Hussain Model Boys High School', area: 'Bhagowal Kalan' },
+  { name: 'Hussain Model Schools – Girls Campus', area: 'Bhagowal Kalan' },
+  { name: 'Government Public High School Bhagowal Kalan', area: 'Bhagowal Kalan' },
+  { name: 'Government Girls High School Bhagowal Kalan', area: 'Bhagowal Kalan' },
+  { name: 'Government Boys Elementary School Bhagowal Kalan', area: 'Bhagowal Kalan' },
+  { name: 'Oxford School System', area: 'Mangowal', featured: true },
+  { name: 'The Innovator School System', area: 'Mangowal' },
+  { name: 'The Country School', area: 'Mangowal', featured: true },
+  { name: 'Ambition Grammar School', area: 'Mangowal' },
+  { name: 'Hira School', area: 'Mangowal' },
+  { name: 'Al-Farabi School', area: 'Mangowal' },
+  { name: 'Government High School Mangowal', area: 'Mangowal' },
+  { name: 'Government Primary School Mangowal', area: 'Mangowal' },
+  { name: 'Government Girls High School Mangowal Sharqi', area: 'Mangowal' },
+  { name: 'IPS School System', area: 'Shadiwal' },
+  { name: 'Dar-e-Arqam School', area: 'Shadiwal', featured: true },
+  { name: 'Bahria Foundation College', area: 'Shadiwal', featured: true },
+  { name: 'Government Islamia High School', area: 'Shadiwal' },
+  { name: 'Government Girls Model High School', area: 'Shadiwal' },
+  { name: 'Government Girls High School', area: 'Shadiwal' },
+  { name: 'The Educators – Ahmad Campus', area: 'Shadiwal' },
+  { name: 'Allied School – Boken Campus', area: 'Boken', featured: true },
+  { name: 'Hira School', area: 'Barila / Bareela Sharif' },
+  { name: 'Government High School Barila Sharif', area: 'Barila / Bareela Sharif' },
+  { name: 'Danish International Grammar School', area: 'Dudhray Sharqi' },
+  { name: 'Sky Vision High School – Majra Shamali', area: 'Majra Shamali' },
+  { name: 'Government Boys Primary School – Nathuwal', area: 'Nathuwal' },
+  { name: 'Government Girls Primary School – Nathuwal', area: 'Nathuwal' },
+  { name: 'Government High School – Gochh', area: 'Gochh' },
+  { name: 'Government High School – Gakhra Kalan', area: 'Gakhra Kalan' },
+  { name: 'Government High School – Machiwal', area: 'Machiwal' },
+  { name: 'Government High School – Thatta Pour', area: 'Thatta Pour' },
+  { name: 'Government High School – Pero Shah', area: 'Pero Shah' },
+  { name: 'Government High School – Kotli Bhagwan', area: 'Kotli Bhagwan' },
+]
+
+export const schoolAreas = [...new Set(schools.map((school) => school.area))]
